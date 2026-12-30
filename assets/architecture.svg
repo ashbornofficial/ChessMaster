@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 156" width="920" height="156" role="img" aria-label="ChessMaster Architecture Pipeline">
+  <defs>
+    <style>
+      .box-title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #ECEEF2; }
+      .box-sub { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10.5px; fill: #8E96A4; }
+      .pulse-line { stroke-dasharray: 8 10; animation: flow 1.8s linear infinite; }
+      @keyframes flow { from { stroke-dashoffset: 36; } to { stroke-dashoffset: 0; } }
+    </style>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="918.5" height="154.5" rx="12" fill="#121316" stroke="#2C313B" stroke-width="1.5"/>
+
+  <!-- Node 1: Capture -->
+  <g transform="translate(26, 36)">
+    <rect width="184" height="84" rx="9" fill="#181A1F" stroke="#2C313B"/>
+    <rect x="14" y="16" width="3" height="22" rx="1.5" fill="#629F5E"/>
+    <text x="26" y="32" class="box-title">Screen Capture</text>
+    <text x="26" y="54" class="box-sub">Auto re-lock tracker</text>
+    <text x="26" y="70" class="box-sub">Multi-monitor Windows</text>
+  </g>
+
+  <!-- Connector 1 -->
+  <line x1="210" y1="78" x2="254" y2="78" stroke="#629F5E" stroke-width="2" class="pulse-line"/>
+  <polygon points="256,78 249,73.5 249,82.5" fill="#629F5E"/>
+
+  <!-- Node 2: Vision -->
+  <g transform="translate(258, 36)">
+    <rect width="184" height="84" rx="9" fill="#181A1F" stroke="#2C313B"/>
+    <rect x="14" y="16" width="3" height="22" rx="1.5" fill="#6C9AD4"/>
+    <text x="26" y="32" class="box-title">ONNX Vision</text>
+    <text x="26" y="54" class="box-sub">Contrast recovery</text>
+    <text x="26" y="70" class="box-sub">Board → FEN + Clock</text>
+  </g>
+
+  <!-- Connector 2 -->
+  <line x1="442" y1="78" x2="486" y2="78" stroke="#629F5E" stroke-width="2" class="pulse-line"/>
+  <polygon points="488,78 481,73.5 481,82.5" fill="#629F5E"/>
+
+  <!-- Node 3: Engine -->
+  <g transform="translate(490, 36)">
+    <rect width="184" height="84" rx="9" fill="#181A1F" stroke="#2C313B"/>
+    <rect x="14" y="16" width="3" height="22" rx="1.5" fill="#D4A259"/>
+    <text x="26" y="32" class="box-title">Engine &amp; Analysis</text>
+    <text x="26" y="54" class="box-sub">Stockfish 19 + Maia</text>
+    <text x="26" y="70" class="box-sub">Threat radar &amp; motifs</text>
+  </g>
+
+  <!-- Connector 3 -->
+  <line x1="674" y1="78" x2="718" y2="78" stroke="#629F5E" stroke-width="2" class="pulse-line"/>
+  <polygon points="720,78 713,73.5 713,82.5" fill="#629F5E"/>
+
+  <!-- Node 4: Output -->
+  <g transform="translate(722, 36)">
+    <rect width="172" height="84" rx="9" fill="#1E2F1E" stroke="#3E613B"/>
+    <rect x="14" y="16" width="3" height="22" rx="1.5" fill="#8EC48A"/>
+    <text x="26" y="32" class="box-title">Overlay &amp; Auto</text>
+    <text x="26" y="54" class="box-sub" style="fill: #B6D8B3;">Hint arrows / TTS</text>
+    <text x="26" y="70" class="box-sub" style="fill: #B6D8B3;">Fixed 420×680 UI</text>
+  </g>
+</svg>

@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-label="ChessMaster Banner">
+  <defs>
+    <style>
+      .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-weight: 700; font-size: 46px; fill: #ECEEF2; letter-spacing: -1.2px; }
+      .sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-weight: 400; font-size: 16px; fill: #9AA2B1; }
+      .meta { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; fill: #629F5E; font-weight: 600; letter-spacing: 0.8px; }
+      .pill-text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; fill: #C9CED6; font-weight: 600; }
+      .eval-text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; fill: #ECEEF2; font-weight: 700; }
+      .coord { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 8px; fill: #7D8593; }
+      .fade-in { animation: fadeIn 0.8s ease-out both; }
+      .hl-1 { animation: sqPulse1 8s infinite ease-in-out; }
+      .hl-2 { animation: sqPulse2 8s infinite ease-in-out; }
+      .arrow-move { animation: arrowGlide 8s infinite ease-in-out; }
+      .eval-fill { animation: evalShift 8s infinite ease-in-out; transform-origin: center bottom; }
+      .dot-live { animation: liveBlink 2.2s infinite ease-in-out; }
+      @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes liveBlink { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      @keyframes sqPulse1 { 0%, 22% { opacity: 0.42; } 25%, 100% { opacity: 0; } }
+      @keyframes sqPulse2 { 0%, 25% { opacity: 0; } 28%, 50% { opacity: 0.42; } 53%, 100% { opacity: 0; } }
+      @keyframes arrowGlide {
+        0%, 22% { opacity: 1; }
+        25%, 48% { opacity: 0; }
+        50%, 72% { opacity: 1; }
+        75%, 100% { opacity: 0; }
+      }
+      @keyframes evalShift {
+        0%, 25% { height: 96px; y: 120px; }
+        30%, 55% { height: 112px; y: 104px; }
+        60%, 82% { height: 104px; y: 112px; }
+        88%, 100% { height: 96px; y: 120px; }
+      }
+    </style>
+  </defs>
+
+  <!-- Outer matte Graphite card -->
+  <rect x="0.75" y="0.75" width="958.5" height="278.5" rx="14" fill="#121316" stroke="#2C313B" stroke-width="1.5"/>
+
+  <!-- Subtle architectural grid lines -->
+  <g stroke="#1C1F26" stroke-width="1">
+    <line x1="64" y1="0" x2="64" y2="280"/>
+    <line x1="628" y1="0" x2="628" y2="280"/>
+  </g>
+
+  <!-- Left brand block -->
+  <g class="fade-in">
+    <!-- Rook mark matching app_icon.ico -->
+    <g transform="translate(88, 56)">
+      <rect x="0.5" y="0.5" width="55" height="55" rx="12" fill="#1A1D22" stroke="#3D4450" stroke-width="1.2"/>
+      <clipPath id="logoClip">
+        <rect x="1" y="1" width="54" height="54" rx="11.5"/>
+      </clipPath>
+      <g clip-path="url(#logoClip)">
+        <rect x="28" y="0" width="28" height="28" fill="#527A4E" fill-opacity="0.38"/>
+        <rect x="0" y="28" width="28" height="28" fill="#527A4E" fill-opacity="0.38"/>
+      </g>
+      <polygon points="13.4,45.9 42.6,45.9 42.6,41.4 38.6,38.6 35.8,23.0 39.8,19.0 39.8,11.2 33.6,11.2 33.6,15.7 30.8,15.7 30.8,11.2 25.2,11.2 25.2,15.7 22.4,15.7 22.4,11.2 16.2,11.2 16.2,19.0 20.2,23.0 17.4,38.6 13.4,41.4" fill="#F2EFE9"/>
+      <rect x="19.6" y="22.4" width="16.8" height="1.3" fill="#1A1D22"/>
+      <polygon points="28,11.2 28,45.9 42.6,45.9 42.6,41.4 38.6,38.6 35.8,23.0 39.8,19.0 39.8,11.2 33.6,11.2 33.6,15.7 30.8,15.7 30.8,11.2" fill="#000000" fill-opacity="0.12"/>
+    </g>
+
+    <!-- Status eyebrow -->
+    <circle cx="164" cy="72" r="3.5" fill="#629F5E" class="dot-live"/>
+    <text x="176" y="76" class="meta">OFFLINE DESKTOP CHESS ENGINE &amp; COACH</text>
+
+    <!-- Wordmark -->
+    <text x="160" y="114" class="title">ChessMaster</text>
+
+    <!-- Subtitle -->
+    <text x="88" y="152" class="sub">Local ONNX board vision, Stockfish 19 + Maia analysis, live hint arrows,</text>
+    <text x="88" y="175" class="sub">tactical motif detection, and a fixed-layout Windows desktop panel.</text>
+
+    <!-- Compact matte tech chips -->
+    <g transform="translate(88, 200)">
+      <rect x="0" y="0" width="92" height="26" rx="6" fill="#181A1F" stroke="#2C313B"/>
+      <text x="46" y="17" text-anchor="middle" class="pill-text">Rust Runtime</text>
+
+      <rect x="102" y="0" width="84" height="26" rx="6" fill="#181A1F" stroke="#2C313B"/>
+      <text x="144" y="17" text-anchor="middle" class="pill-text">Flutter UI</text>
+
+      <rect x="196" y="0" width="98" height="26" rx="6" fill="#181A1F" stroke="#2C313B"/>
+      <text x="245" y="17" text-anchor="middle" class="pill-text">Stockfish 19</text>
+
+      <rect x="304" y="0" width="108" height="26" rx="6" fill="#1E2F1E" stroke="#3E613B"/>
+      <text x="358" y="17" text-anchor="middle" style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; fill: #8EC48A; font-weight: 600;">Setup .exe</text>
+    </g>
+  </g>
+
+  <!-- Right animated miniature board + eval bar -->
+  <g transform="translate(678, 42)">
+    <!-- Eval bar -->
+    <rect x="-22" y="0" width="12" height="196" rx="4" fill="#21242B" stroke="#2C313B"/>
+    <rect x="-21" y="104" width="10" height="91" rx="3" fill="#E4E6E0" class="eval-fill"/>
+    <text x="-16" y="191" text-anchor="middle" style="font-family: ui-monospace, monospace; font-size: 6.5px; fill: #121316; font-weight: 700;">+</text>
+
+    <!-- Board frame -->
+    <rect x="-2" y="-2" width="196" height="196" rx="8" fill="#181A1F" stroke="#2C313B" stroke-width="1.5"/>
+    <clipPath id="boardClip">
+      <rect x="0" y="0" width="192" height="192" rx="6"/>
+    </clipPath>
+    <g clip-path="url(#boardClip)">
+      <!-- 6x6 clean crop of classic board colors (#E4E6E0 / #5F7C58) -->
+      <rect x="0" y="0" width="192" height="192" fill="#E4E6E0"/>
+      <g fill="#5F7C58">
+        <rect x="32" y="0" width="32" height="32"/><rect x="96" y="0" width="32" height="32"/><rect x="160" y="0" width="32" height="32"/>
+        <rect x="0" y="32" width="32" height="32"/><rect x="64" y="32" width="32" height="32"/><rect x="128" y="32" width="32" height="32"/>
+        <rect x="32" y="64" width="32" height="32"/><rect x="96" y="64" width="32" height="32"/><rect x="160" y="64" width="32" height="32"/>
+        <rect x="0" y="96" width="32" height="32"/><rect x="64" y="96" width="32" height="32"/><rect x="128" y="96" width="32" height="32"/>
+        <rect x="32" y="128" width="32" height="32"/><rect x="96" y="128" width="32" height="32"/><rect x="160" y="128" width="32" height="32"/>
+        <rect x="0" y="160" width="32" height="32"/><rect x="64" y="160" width="32" height="32"/><rect x="128" y="160" width="32" height="32"/>
+      </g>
+
+      <!-- Animated last-move highlights -->
+      <rect x="64" y="128" width="32" height="32" fill="#C9D96F" class="hl-1"/>
+      <rect x="64" y="96" width="32" height="32" fill="#C9D96F" class="hl-1"/>
+      <rect x="96" y="64" width="32" height="32" fill="#C9D96F" class="hl-2"/>
+      <rect x="128" y="32" width="32" height="32" fill="#C9D96F" class="hl-2"/>
+
+      <!-- Minimal geometric pieces -->
+      <circle cx="80" cy="112" r="9.5" fill="#F6F5F0" stroke="#22252A" stroke-width="1.6"/>
+      <circle cx="112" cy="80" r="9.5" fill="#23262B" stroke="#E4E6E0" stroke-width="1.2"/>
+      <circle cx="144" cy="144" r="9.5" fill="#F6F5F0" stroke="#22252A" stroke-width="1.6"/>
+      <circle cx="48" cy="48" r="9.5" fill="#23262B" stroke="#E4E6E0" stroke-width="1.2"/>
+
+      <!-- Animated Coach arrow -->
+      <g class="arrow-move">
+        <line x1="80" y1="112" x2="108" y2="84" stroke="#629F5E" stroke-width="4.5" stroke-linecap="round"/>
+        <polygon points="113,79 101,81 111,91" fill="#629F5E"/>
+      </g>
+    </g>
+
+    <!-- Caption bar under board -->
+    <rect x="-2" y="202" width="196" height="22" rx="5" fill="#181A1F" stroke="#2C313B"/>
+    <circle cx="9" cy="213" r="3" fill="#629F5E" class="dot-live"/>
+    <text x="18" y="216.5" class="eval-text">BEST  Nf3</text>
+    <text x="185" y="216.5" text-anchor="end" style="font-family: ui-monospace, monospace; font-size: 9.5px; fill: #8EC48A; font-weight: 700;">+0.8</text>
+  </g>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 196" width="920" height="196" role="img" aria-label="ChessMaster Core Modules">
+  <defs>
+    <style>
+      .ct { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #ECEEF2; }
+      .cd { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-size: 11px; fill: #8E96A4; }
+      .cm { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; font-weight: 600; fill: #629F5E; }
+      .scan { animation: scanBar 4.5s infinite ease-in-out; }
+      .radar { animation: radarPulse 2.8s infinite ease-out; transform-origin: 24px 36px; }
+      .lift { animation: cardGlow 6s infinite ease-in-out; }
+      .lift2 { animation: cardGlow 6s 1.5s infinite ease-in-out; }
+      .lift3 { animation: cardGlow 6s 3.0s infinite ease-in-out; }
+      .lift4 { animation: cardGlow 6s 4.5s infinite ease-in-out; }
+      @keyframes scanBar { 0%, 100% { width: 28px; opacity: 0.55; } 50% { width: 88px; opacity: 1; } }
+      @keyframes radarPulse { 0% { r: 4; opacity: 0.85; } 100% { r: 12; opacity: 0; } }
+      @keyframes cardGlow { 0%, 100% { stroke: #2C313B; } 18%, 32% { stroke: #629F5E; } }
+    </style>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="918.5" height="194.5" rx="12" fill="#121316" stroke="#2C313B" stroke-width="1.5"/>
+
+  <!-- Card 1: Threat Radar -->
+  <g transform="translate(22, 24)">
+    <rect width="206" height="148" rx="9" fill="#181A1F" stroke="#2C313B" stroke-width="1.2" class="lift"/>
+    <circle cx="24" cy="36" r="4" fill="#D4615E"/>
+    <circle cx="24" cy="36" r="4" fill="none" stroke="#D4615E" stroke-width="1.4" class="radar"/>
+    <text x="42" y="40" class="cm" style="fill:#D4615E;">THREAT RADAR</text>
+    <text x="18" y="72" class="ct">Null-Move Alerts</text>
+    <text x="18" y="92" class="cd">Shows red warning arrows for</text>
+    <text x="18" y="108" class="cd">opponent threats in real time.</text>
+    <rect x="18" y="126" width="54" height="3" rx="1.5" fill="#D4615E" class="scan"/>
+  </g>
+
+  <!-- Card 2: Motifs & Book -->
+  <g transform="translate(245, 24)">
+    <rect width="206" height="148" rx="9" fill="#181A1F" stroke="#2C313B" stroke-width="1.2" class="lift2"/>
+    <rect x="18" y="29" width="14" height="14" rx="3" fill="#1E2F1E" stroke="#629F5E" stroke-width="1.2"/>
+    <text x="42" y="40" class="cm">PURE RUST CORE</text>
+    <text x="18" y="72" class="ct">Tactical Motif Engine</text>
+    <text x="18" y="92" class="cd">Auto-tags Forks, Pins, Skewers,</text>
+    <text x="18" y="108" class="cd">Hanging Pieces &amp; Mate threats.</text>
+    <rect x="18" y="126" width="44" height="3" rx="1.5" fill="#629F5E" class="scan"/>
+  </g>
+
+  <!-- Card 3: Vision & Clock -->
+  <g transform="translate(468, 24)">
+    <rect width="206" height="148" rx="9" fill="#181A1F" stroke="#2C313B" stroke-width="1.2" class="lift3"/>
+    <rect x="18" y="29" width="14" height="14" rx="3" fill="#1B263D" stroke="#6C9AD4" stroke-width="1.2"/>
+    <text x="42" y="40" class="cm" style="fill:#6C9AD4;">ONNX VISION</text>
+    <text x="18" y="72" class="ct">Adaptive Board Tracking</text>
+    <text x="18" y="92" class="cd">Auto re-locks moved windows</text>
+    <text x="18" y="108" class="cd">with contrast recovery &amp; OCR.</text>
+    <rect x="18" y="126" width="38" height="3" rx="1.5" fill="#6C9AD4" class="scan"/>
+  </g>
+
+  <!-- Card 4: Analytics & Setup -->
+  <g transform="translate(691, 24)">
+    <rect width="206" height="148" rx="9" fill="#181A1F" stroke="#2C313B" stroke-width="1.2" class="lift4"/>
+    <rect x="18" y="29" width="14" height="14" rx="3" fill="#2D2515" stroke="#D4A259" stroke-width="1.2"/>
+    <text x="42" y="40" class="cm" style="fill:#D4A259;">REVIEW &amp; SETUP</text>
+    <text x="18" y="72" class="ct">Coach &amp; Setup Wizard</text>
+    <text x="18" y="92" class="cd">Eval chart, mistake replay, archive</text>
+    <text x="18" y="108" class="cd">dashboard &amp; offline .exe setup.</text>
+    <rect x="18" y="126" width="48" height="3" rx="1.5" fill="#D4A259" class="scan"/>
+  </g>
+</svg>
