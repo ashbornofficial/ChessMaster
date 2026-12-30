@@ -1,0 +1,24 @@
+//! Native services ported from src/services and src/utils.
+#![recursion_limit = "256"]
+pub mod adaptive;
+pub mod android;
+pub mod archive;
+pub mod book;
+pub mod controller;
+pub mod cpu;
+pub mod desktop;
+pub mod diagnostics;
+pub mod engine;
+pub mod ffi;
+pub mod hotkeys;
+pub mod human;
+pub mod installer;
+pub mod maia;
+pub mod prefs;
+pub mod resources;
+pub mod session;
+pub mod syzygy;
+pub mod threat;
+pub mod updater;
+pub mod vision;
+pub mod voice;
